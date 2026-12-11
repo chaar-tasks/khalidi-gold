@@ -1,0 +1,640 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>الخالدي للذهب والمجوهرات | Al-Khalidi Gold &amp; Jewelry</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Live Gold Price Ticker -->
+  <div class="gold-ticker" aria-label="Live Gold Prices">
+    <div class="ticker-track">
+      <div class="ticker-item">
+        <span class="ticker-label" data-i18n="ticker_24k">عيار 24</span>
+        <span class="ticker-price" data-price="24k">$119.86 / g</span>
+        <span class="ticker-change up">▲ 0.8%</span>
+      </div>
+      <div class="ticker-item">
+        <span class="ticker-label" data-i18n="ticker_21k">عيار 21</span>
+        <span class="ticker-price" data-price="21k">$104.88 / g</span>
+        <span class="ticker-change up">▲ 0.6%</span>
+      </div>
+      <div class="ticker-item">
+        <span class="ticker-label" data-i18n="ticker_18k">عيار 18</span>
+        <span class="ticker-price" data-price="18k">$89.90 / g</span>
+        <span class="ticker-change up">▲ 0.5%</span>
+      </div>
+      <div class="ticker-item">
+        <span class="ticker-label" data-i18n="ticker_ounce">الأونصة العالمية</span>
+        <span class="ticker-price" data-price="ounce">$3,728.00</span>
+        <span class="ticker-change up">▲ 1.1%</span>
+      </div>
+      <!-- Duplicate for seamless loop -->
+      <div class="ticker-item" aria-hidden="true">
+        <span class="ticker-label" data-i18n="ticker_24k">عيار 24</span>
+        <span class="ticker-price" data-price="24k">$119.86 / g</span>
+        <span class="ticker-change up">▲ 0.8%</span>
+      </div>
+      <div class="ticker-item" aria-hidden="true">
+        <span class="ticker-label" data-i18n="ticker_21k">عيار 21</span>
+        <span class="ticker-price" data-price="21k">$104.88 / g</span>
+        <span class="ticker-change up">▲ 0.6%</span>
+      </div>
+      <div class="ticker-item" aria-hidden="true">
+        <span class="ticker-label" data-i18n="ticker_18k">عيار 18</span>
+        <span class="ticker-price" data-price="18k">$89.90 / g</span>
+        <span class="ticker-change up">▲ 0.5%</span>
+      </div>
+      <div class="ticker-item" aria-hidden="true">
+        <span class="ticker-label" data-i18n="ticker_ounce">الأونصة العالمية</span>
+        <span class="ticker-price" data-price="ounce">$3,728.00</span>
+        <span class="ticker-change up">▲ 1.1%</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- Header / Navbar -->
+  <header class="navbar" id="navbar">
+    <div class="container nav-container">
+      <a href="#hero" class="brand">
+        <div class="brand-text">
+          <span class="brand-name" data-i18n="brand_name">الخالدي</span>
+          <span class="brand-sub" data-i18n="brand_sub">للذهب والمجوهرات</span>
+        </div>
+      </a>
+
+      <nav class="nav-links" id="navLinks">
+        <a href="#collections" data-i18n="nav_collections">المجموعات</a>
+        <a href="#calculator" data-i18n="nav_calculator">حاسبة الذهب</a>
+        <a href="#heritage" data-i18n="nav_heritage">حكايتنا</a>
+        <a href="#testimonials" data-i18n="nav_reviews">آراء العملاء</a>
+        <a href="#contact" data-i18n="nav_contact">تواصل معنا</a>
+      </nav>
+
+      <div class="nav-actions">
+        <button class="lang-toggle" id="langToggle" aria-label="Switch Language">
+          <span id="langLabel">EN</span>
+        </button>
+        <a href="#contact" class="btn btn-gold btn-sm shimmer-btn" data-i18n="nav_book">احجز موعداً</a>
+        <button class="menu-toggle" id="menuToggle" aria-label="Toggle Menu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero" id="hero">
+    <div class="hero-particles" id="heroParticles" aria-hidden="true"></div>
+    <div class="hero-glow" aria-hidden="true"></div>
+    <div class="container hero-grid">
+      <div class="hero-content reveal">
+        <h1 class="hero-title" data-i18n="hero_title">
+          فخامة الذهب الخالص<br />
+          <span class="gold-gradient-text">تُصاغ لتُخلّد</span>
+        </h1>
+        <p class="hero-desc" data-i18n="hero_desc">
+          في مجوهرات الخالدي، نمزج بين عراقة الصياغة العربية وأرقى التصاميم العالمية لنقدم لكِ قطعاً تليق بأجمل لحظات العمر.
+        </p>
+        <div class="hero-buttons">
+          <a href="#collections" class="btn btn-gold shimmer-btn" data-i18n="hero_cta_primary">استكشف المجموعات</a>
+          <a href="#calculator" class="btn btn-outline" data-i18n="hero_cta_secondary">احسب سعر قطعتك</a>
+        </div>
+        <div class="hero-trust">
+          <span data-i18n="trust_1">عيار مضمون 100%</span>
+          <span class="dot">•</span>
+          <span data-i18n="trust_2">فحص إلكتروني فوري</span>
+          <span class="dot">•</span>
+          <span data-i18n="trust_3">ضمان مدى الحياة</span>
+        </div>
+      </div>
+
+      <div class="hero-visual reveal">
+        <div class="showcase-halo" aria-hidden="true"></div>
+        <div class="svg-3d-stage" id="heroShowcase">
+          <svg viewBox="0 0 400 400" class="hero-svg-3d" aria-hidden="true">
+            <defs>
+              <linearGradient id="goldTop" x1="0%" y1="0%" x2="100%" y2="100%">
+                <stop offset="0%" stop-color="#FFF7D6" />
+                <stop offset="50%" stop-color="#E5C158" />
+                <stop offset="100%" stop-color="#B8860B" />
+              </linearGradient>
+              <linearGradient id="goldLeft" x1="0%" y1="0%" x2="100%" y2="100%">
+                <stop offset="0%" stop-color="#D4AF37" />
+                <stop offset="100%" stop-color="#6E4E08" />
+              </linearGradient>
+              <linearGradient id="goldRight" x1="100%" y1="0%" x2="0%" y2="100%">
+                <stop offset="0%" stop-color="#FFE89E" />
+                <stop offset="100%" stop-color="#8C6511" />
+              </linearGradient>
+              <radialGradient id="coreGlow" cx="50%" cy="50%" r="50%">
+                <stop offset="0%" stop-color="#FFF9E0" stop-opacity="0.95" />
+                <stop offset="45%" stop-color="#D4AF37" stop-opacity="0.4" />
+                <stop offset="100%" stop-color="#D4AF37" stop-opacity="0" />
+              </radialGradient>
+              <filter id="goldShadow" x="-20%" y="-20%" width="140%" height="140%">
+                <feDropShadow dx="0" dy="18" stdDeviation="16" flood-color="#D4AF37" flood-opacity="0.32" />
+              </filter>
+            </defs>
+
+            <!-- Ambient Core Glow -->
+            <circle cx="200" cy="200" r="150" fill="url(#coreGlow)" />
+
+            <!-- Rotating Precision Starburst Rays -->
+            <g class="svg-rays" opacity="0.45">
+              <line x1="200" y1="20" x2="200" y2="380" stroke="url(#goldTop)" stroke-width="1" />
+              <line x1="20" y1="200" x2="380" y2="200" stroke="url(#goldTop)" stroke-width="1" />
+              <line x1="72" y1="72" x2="328" y2="328" stroke="url(#goldTop)" stroke-width="0.8" />
+              <line x1="328" y1="72" x2="72" y2="328" stroke="url(#goldTop)" stroke-width="0.8" />
+            </g>
+
+            <!-- 3D Faceted Gold Gem -->
+            <g filter="url(#goldShadow)" class="svg-gem-body">
+              <!-- Top Crown -->
+              <polygon points="200,48 295,125 200,155" fill="url(#goldTop)" />
+              <polygon points="200,48 105,125 200,155" fill="url(#goldRight)" />
+              <!-- Side Facets -->
+              <polygon points="105,125 65,195 145,215 200,155" fill="url(#goldLeft)" />
+              <polygon points="295,125 335,195 255,215 200,155" fill="url(#goldTop)" />
+              <!-- Center Table -->
+              <polygon points="200,155 255,215 200,265 145,215" fill="url(#goldRight)" />
+              <!-- Lower Pavilion -->
+              <polygon points="65,195 145,215 200,352" fill="url(#goldLeft)" />
+              <polygon points="335,195 255,215 200,352" fill="url(#goldRight)" />
+              <polygon points="145,215 200,265 200,352" fill="url(#goldTop)" />
+              <polygon points="255,215 200,265 200,352" fill="url(#goldLeft)" />
+            </g>
+
+            <!-- Sparkle Accents -->
+            <path d="M315 75 L320 88 L333 93 L320 98 L315 111 L310 98 L297 93 L310 88 Z" fill="#FFF7D6" class="svg-sparkle" />
+            <path d="M85 280 L88 289 L97 292 L88 295 L85 304 L82 295 L73 292 L82 289 Z" fill="#FFE89E" class="svg-sparkle" />
+          </svg>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Curated Collections -->
+  <section class="section" id="collections">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-kicker" data-i18n="col_kicker">تشكيلاتنا المختارة</span>
+        <h2 class="section-title" data-i18n="col_title">مجموعات الخالدي الفاخرة</h2>
+        <p class="section-subtitle" data-i18n="col_subtitle">اختاري من بين أرقى التصاميم المصاغة بدقة متناهية وعيار مضمون 100%</p>
+      </div>
+
+      <div class="filter-bar reveal" role="tablist">
+        <button class="filter-btn active" data-filter="all" data-i18n="filter_all">الكل</button>
+        <button class="filter-btn" data-filter="21k" data-i18n="filter_21k">ذهب عيار 21</button>
+        <button class="filter-btn" data-filter="18k" data-i18n="filter_18k">ذهب عيار 18</button>
+        <button class="filter-btn" data-filter="bridal" data-i18n="filter_bridal">أطقم العرائس</button>
+        <button class="filter-btn" data-filter="bullion" data-i18n="filter_bullion">سبائك وليرات</button>
+      </div>
+
+      <div class="collections-grid" id="collectionsGrid">
+        <article class="product-card reveal" data-category="21k bridal">
+          <div class="product-art">
+            <img src="images/bridal-set.jpg" alt="طقم السلطانة الملكي" loading="lazy" />
+          </div>
+          <div class="product-info">
+            <h3 data-i18n="prod_1_title">طقم السلطانة الملكي</h3>
+            <p data-i18n="prod_1_desc">طقم عروس متكامل بنقوش عربية أصيلة ولمعة استثنائية.</p>
+            <div class="product-meta">
+              <span class="weight">42.5g</span>
+              <button class="btn-link quick-view-btn" data-id="1" data-i18n="quick_view">معاينة سريعة ←</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="product-card reveal" data-category="18k">
+          <div class="product-art">
+            <img src="images/bracelet.jpg" alt="سوار لؤلؤة الشرق" loading="lazy" />
+          </div>
+          <div class="product-info">
+            <h3 data-i18n="prod_2_title">سوار لؤلؤة الشرق</h3>
+            <p data-i18n="prod_2_desc">تصميم عصري ناعم مرصع بأحجار الزركون الفاخرة.</p>
+            <div class="product-meta">
+              <span class="weight">14.2g</span>
+              <button class="btn-link quick-view-btn" data-id="2" data-i18n="quick_view">معاينة سريعة ←</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="product-card reveal" data-category="bullion">
+          <div class="product-art">
+            <img src="images/bullion.jpg" alt="سبيكة الخالدي السويسرية" loading="lazy" />
+          </div>
+          <div class="product-info">
+            <h3 data-i18n="prod_3_title">سبيكة الخالدي السويسرية</h3>
+            <p data-i18n="prod_3_desc">ذهب خالص 999.9 مغلفة بشهادة ضمان دولية.</p>
+            <div class="product-meta">
+              <span class="weight">31.1g</span>
+              <button class="btn-link quick-view-btn" data-id="3" data-i18n="quick_view">معاينة سريعة ←</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="product-card reveal" data-category="21k">
+          <div class="product-art">
+            <img src="images/bangles.jpg" alt="غوايش التراث الذهبية" loading="lazy" />
+          </div>
+          <div class="product-info">
+            <h3 data-i18n="prod_4_title">غوايش التراث الذهبية</h3>
+            <p data-i18n="prod_4_desc">تشكيلة أساور كلاسيكية محفورة بالليزر بدقة عالية.</p>
+            <div class="product-meta">
+              <span class="weight">28.0g</span>
+              <button class="btn-link quick-view-btn" data-id="4" data-i18n="quick_view">معاينة سريعة ←</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="product-card reveal" data-category="18k bridal">
+          <div class="product-art">
+            <img src="images/bracelet.jpg" alt="خاتم الماسة الأبدية" loading="lazy" />
+          </div>
+          <div class="product-info">
+            <h3 data-i18n="prod_5_title">خاتم الماسة الأبدية</h3>
+            <p data-i18n="prod_5_desc">تصميم إيطالي رفيع يجمع بين الفخامة والبساطة.</p>
+            <div class="product-meta">
+              <span class="weight">6.8g</span>
+              <button class="btn-link quick-view-btn" data-id="5" data-i18n="quick_view">معاينة سريعة ←</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="product-card reveal" data-category="bullion 21k">
+          <div class="product-art">
+            <img src="images/bullion.jpg" alt="ليرة ذهب إنجليزي" loading="lazy" />
+          </div>
+          <div class="product-info">
+            <h3 data-i18n="prod_6_title">ليرة ذهب إنجليزي</h3>
+            <p data-i18n="prod_6_desc">الخيار الأول للادخار والهدايا القيّمة في المناسبات.</p>
+            <div class="product-meta">
+              <span class="weight">8.0g</span>
+              <button class="btn-link quick-view-btn" data-id="6" data-i18n="quick_view">معاينة سريعة ←</button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Interactive Gold Calculator -->
+  <section class="section section-alt" id="calculator">
+    <div class="container">
+      <div class="calc-wrapper reveal">
+        <div class="calc-info">
+          <span class="section-kicker" data-i18n="calc_kicker">شفافية تامة</span>
+          <h2 class="section-title" data-i18n="calc_title">حاسبة الذهب التفاعلية</h2>
+          <p class="section-subtitle" data-i18n="calc_subtitle">
+            احسب القيمة التقديرية لقطعتك فوراً بناءً على أسعار الذهب العالمية اليومية.
+          </p>
+          <ul class="calc-features">
+            <li data-i18n="calc_feat_1">✦ تحديث لحظي لأسعار العيارات (24، 21، 18)</li>
+            <li data-i18n="calc_feat_2">✦ خيار احتساب المصنعية التقديرية</li>
+            <li data-i18n="calc_feat_3">✦ إمكانية طلب تسعيرة رسمية مباشرة عبر واتساب</li>
+          </ul>
+        </div>
+
+        <div class="calc-box">
+          <div class="form-group">
+            <label for="karatSelect" data-i18n="calc_karat_label">اختر العيار</label>
+            <select id="karatSelect">
+              <option value="119.86" data-i18n="opt_24k">عيار 24 ($119.86 / غرام)</option>
+              <option value="104.88" selected data-i18n="opt_21k">عيار 21 ($104.88 / غرام)</option>
+              <option value="89.90" data-i18n="opt_18k">عيار 18 ($89.90 / غرام)</option>
+            </select>
+          </div>
+
+          <div class="form-group">
+            <label for="weightInput" data-i18n="calc_weight_label">الوزن بالغرام (g)</label>
+            <input type="number" id="weightInput" min="1" max="5000" value="10" step="0.5" />
+          </div>
+
+          <div class="form-group">
+            <label for="craftInput" data-i18n="calc_craft_label">المصنعية للغرام ($)</label>
+            <input type="number" id="craftInput" min="0" max="100" value="5" step="1" />
+          </div>
+
+          <div class="calc-result">
+            <span data-i18n="calc_total_label">السعر التقديري الإجمالي</span>
+            <strong id="calcTotal">$789.50</strong>
+          </div>
+
+          <a href="#contact" class="btn btn-gold shimmer-btn full-width" data-i18n="calc_cta">اطلب تسعيرة رسمية</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Craftsmanship & Heritage -->
+  <section class="section" id="heritage">
+    <div class="container heritage-grid">
+      <div class="heritage-content reveal">
+        <span class="section-kicker" data-i18n="her_kicker">أصالة وثقة</span>
+        <h2 class="section-title" data-i18n="her_title">حكاية الخالدي مع الذهب</h2>
+        <p class="heritage-text" data-i18n="her_text">
+          منذ أكثر من ربع قرن، ونحن نضع معايير الدقة والأمانة في صميم كل قطعة نقدمها. جميع مشغولاتنا مفحوصة ومختومة رسمياً، وتُسلّم مع فاتورة ضريبية وشهادة ضمان مدى الحياة للعيار.
+        </p>
+
+        <div class="stats-grid">
+          <div class="stat-card">
+            <span class="stat-number" data-target="28">0</span><span class="stat-plus">+</span>
+            <p data-i18n="stat_years">عاماً من الخبرة</p>
+          </div>
+          <div class="stat-card">
+            <span class="stat-number" data-target="15000">0</span><span class="stat-plus">+</span>
+            <p data-i18n="stat_clients">عميل يثق بنا</p>
+          </div>
+          <div class="stat-card">
+            <span class="stat-number" data-target="100">0</span><span class="stat-plus">%</span>
+            <p data-i18n="stat_purity">عيار مضمون</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="heritage-pillars reveal">
+        <div class="pillar-card">
+          <span class="pillar-icon">⚖️</span>
+          <div>
+            <h4 data-i18n="pil_1_title">موازين إلكترونية دقيقة</h4>
+            <p data-i18n="pil_1_desc">شفافية كاملة في الوزن والعيار أمام العميل.</p>
+          </div>
+        </div>
+        <div class="pillar-card">
+          <span class="pillar-icon">🛡️</span>
+          <div>
+            <h4 data-i18n="pil_2_title">ضمان وصيانة مجانية</h4>
+            <p data-i18n="pil_2_desc">تلميع وفحص دوري مجاني لجميع مشتريات الخالدي.</p>
+          </div>
+        </div>
+        <div class="pillar-card">
+          <span class="pillar-icon">✨</span>
+          <div>
+            <h4 data-i18n="pil_3_title">تصاميم حصرية</h4>
+            <p data-i18n="pil_3_desc">قطع مصاغة خصيصاً لتناسب ذوقك الرفيع.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Bridal Lookbook -->
+  <section class="section" id="lookbook">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-kicker" data-i18n="look_kicker">إطلالة العروس</span>
+        <h2 class="section-title" data-i18n="look_title">معرض أطقم العرائس الملكي</h2>
+        <p class="section-subtitle" data-i18n="look_subtitle">تشكيلة مختارة من أفخم أطقم الشبكة المصاغة بعناية لتتألقي في ليلة العمر.</p>
+      </div>
+
+      <div class="lookbook-grid">
+        <div class="lookbook-card lookbook-featured reveal">
+          <img src="images/bridal-set.jpg" alt="طقم التاج السلطاني" loading="lazy" />
+          <div class="lookbook-overlay">
+            <h3 data-i18n="look_1_title">طقم التاج السلطاني — 52g</h3>
+            <p data-i18n="look_1_desc">عقد ملكي مع أقراط وسوار متناغم عيار 21</p>
+            <a href="#contact" class="btn btn-gold btn-sm shimmer-btn" data-i18n="look_cta">احجزي معاينة خاصة</a>
+          </div>
+        </div>
+
+        <div class="lookbook-card reveal">
+          <img src="images/bangles.jpg" alt="طقم غوايش الأميرة" loading="lazy" />
+          <div class="lookbook-overlay">
+            <h3 data-i18n="look_2_title">غوايش الأميرة — 34g</h3>
+            <p data-i18n="look_2_desc">نقوش ليزر دقيقة ولمعة تدوم</p>
+          </div>
+        </div>
+
+        <div class="lookbook-card reveal">
+          <img src="images/bracelet.jpg" alt="طقم لؤلؤة الشرق" loading="lazy" />
+          <div class="lookbook-overlay">
+            <h3 data-i18n="look_3_title">سوار لؤلؤة الشرق — 18g</h3>
+            <p data-i18n="look_3_desc">تصميم عيار 18 مرصع بأحجار فاخرة</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Gold Care & FAQ -->
+  <section class="section section-alt" id="faq">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-kicker" data-i18n="faq_kicker">دليل الخالدي</span>
+        <h2 class="section-title" data-i18n="faq_title">العناية بالذهب والأسئلة الشائعة</h2>
+      </div>
+
+      <div class="faq-list reveal">
+        <div class="faq-item open">
+          <button class="faq-question" aria-expanded="true">
+            <span data-i18n="faq_q1">كيف أحافظ على لمعان الذهب لأطول فترة؟</span>
+            <span class="faq-icon">+</span>
+          </button>
+          <div class="faq-answer">
+            <p data-i18n="faq_a1">يُنصح بتجنب ملامسة العطور والمنظفات المباشرة للذهب، وحفظ كل قطعة في علبة مبطنة منفصلة، مع الاستفادة من خدمة التلميع المجاني في بوتيك الخالدي.</p>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-question" aria-expanded="false">
+            <span data-i18n="faq_q2">هل جميع القطع مرفقة بشهادة ضمان وفاتورة؟</span>
+            <span class="faq-icon">+</span>
+          </button>
+          <div class="faq-answer">
+            <p data-i18n="faq_a2">نعم، كل قطعة من الخالدي مختومة رسمياً وتُسلّم مع فاتورة ضريبية مفصلة وشهادة ضمان مدى الحياة للعيار والوزن.</p>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-question" aria-expanded="false">
+            <span data-i18n="faq_q3">هل تتوفر خدمة استبدال الذهب القديم؟</span>
+            <span class="faq-icon">+</span>
+          </button>
+          <div class="faq-answer">
+            <p data-i18n="faq_a3">بالتأكيد، نقدم تقييماً فورياً وعادلاً للذهب القديم بناءً على السعر العالمي اللحظي مع إمكانية الاستبدال بأي قطعة جديدة.</p>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-question" aria-expanded="false">
+            <span data-i18n="faq_q4">كم يستغرق تفصيل قطعة خاصة أو نقش اسم؟</span>
+            <span class="faq-icon">+</span>
+          </button>
+          <div class="faq-answer">
+            <p data-i18n="faq_a4">تستغرق الطلبات الخاصة عادةً من 5 إلى 10 أيام عمل حسب دقة التصميم، مع متابعة مستمرة حتى الاستلام.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Testimonials -->
+  <section class="section section-alt" id="testimonials">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-kicker" data-i18n="rev_kicker">ثقة عملائنا</span>
+        <h2 class="section-title" data-i18n="rev_title">ماذا يقولون عن الخالدي؟</h2>
+      </div>
+
+      <div class="reviews-grid">
+        <div class="review-card reveal">
+          <div class="stars">★★★★★</div>
+          <p class="review-text" data-i18n="rev_1_text">
+            "تعامل راقٍ جداً وأمانة عالية. اشتريت طقم الشبكة من عندهم وكانت اللمعة والتفاصيل خيالية."
+          </p>
+          <span class="review-author" data-i18n="rev_1_author">— سارة العلي</span>
+        </div>
+        <div class="review-card reveal">
+          <div class="stars">★★★★★</div>
+          <p class="review-text" data-i18n="rev_2_text">
+            "أفضل محل لشراء السبائك والليرات، أسعارهم واضحة وخدمتهم سريعة واحترافية."
+          </p>
+          <span class="review-author" data-i18n="rev_2_author">— محمد المنصور</span>
+        </div>
+        <div class="review-card reveal">
+          <div class="stars">★★★★★</div>
+          <p class="review-text" data-i18n="rev_3_text">
+            "تشكيلة عيار 18 عندهم مميزة جداً ومختلفة عن السوق، أنصح بزيارة البوتيك."
+          </p>
+          <span class="review-author" data-i18n="rev_3_author">— ريم الحسن</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Boutique & Contact -->
+  <section class="section" id="contact">
+    <div class="container contact-grid">
+      <div class="contact-info reveal">
+        <span class="section-kicker" data-i18n="con_kicker">زورونا في البوتيك</span>
+        <h2 class="section-title" data-i18n="con_title">تواصل مع مجوهرات الخالدي</h2>
+        <p class="section-subtitle" data-i18n="con_subtitle">
+          يسعدنا استقبالكم يومياً لمعاينة أحدث التشكيلات أو حجز موعد خاص لأطقم العرائس.
+        </p>
+
+        <div class="contact-details">
+          <div class="contact-item">
+            <span>📍</span>
+            <div>
+              <strong data-i18n="con_addr_label">العنوان</strong>
+              <p data-i18n="con_addr_val">سوق الذهب الرئيسي — بوابة رقم 3</p>
+            </div>
+          </div>
+          <div class="contact-item">
+            <span>🕒</span>
+            <div>
+              <strong data-i18n="con_hours_label">ساعات العمل</strong>
+              <p data-i18n="con_hours_val">يومياً من 10:00 صباحاً حتى 10:00 مساءً</p>
+            </div>
+          </div>
+          <div class="contact-item">
+            <span>📞</span>
+            <div>
+              <strong data-i18n="con_phone_label">الهاتف والواتساب</strong>
+              <p dir="ltr">+962 79 000 0000</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <form class="contact-form reveal" id="appointmentForm">
+        <h3 data-i18n="form_title">احجز موعداً خاصاً</h3>
+        <div class="form-group">
+          <input type="text" id="clientName" required placeholder="الاسم الكامل" data-i18n-placeholder="form_name" />
+        </div>
+        <div class="form-group">
+          <input type="tel" id="clientPhone" required placeholder="رقم الهاتف" data-i18n-placeholder="form_phone" />
+        </div>
+        <div class="form-group">
+          <select id="clientInterest">
+            <option value="bridal" data-i18n="form_opt_1">معاينة أطقم عرائس</option>
+            <option value="bullion" data-i18n="form_opt_2">شراء سبائك وليرات</option>
+            <option value="custom" data-i18n="form_opt_3">تفصيل قطعة خاصة</option>
+          </select>
+        </div>
+        <button type="submit" class="btn btn-gold shimmer-btn full-width" data-i18n="form_submit">تأكيد الحجز</button>
+        <p class="form-feedback" id="formFeedback" aria-live="polite"></p>
+      </form>
+    </div>
+  </section>
+
+  <!-- Luxury Footer -->
+  <footer class="footer">
+    <div class="footer-glow" aria-hidden="true"></div>
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="#hero" class="brand">
+            <div class="brand-text">
+              <span class="brand-name" data-i18n="brand_name">الخالدي</span>
+              <span class="brand-sub" data-i18n="brand_sub">للذهب والمجوهرات</span>
+            </div>
+          </a>
+          <p class="footer-tagline" data-i18n="footer_tagline">
+            صياغة ملكية تجمع بين أصالة التراث العربي وفخامة التصميم العصري منذ عام 1998.
+          </p>
+          <div class="footer-socials">
+            <a href="#contact" class="social-pill" aria-label="Instagram">IG</a>
+            <a href="#contact" class="social-pill" aria-label="WhatsApp">WA</a>
+            <a href="#contact" class="social-pill" aria-label="Snapchat">SC</a>
+          </div>
+        </div>
+
+        <div class="footer-col">
+          <h4 data-i18n="footer_links_title">روابط سريعة</h4>
+          <ul>
+            <li><a href="#collections" data-i18n="nav_collections">المجموعات</a></li>
+            <li><a href="#calculator" data-i18n="nav_calculator">حاسبة الذهب</a></li>
+            <li><a href="#heritage" data-i18n="nav_heritage">حكايتنا</a></li>
+            <li><a href="#contact" data-i18n="nav_contact">تواصل معنا</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4 data-i18n="footer_col_title">الأقسام</h4>
+          <ul>
+            <li><a href="#collections" data-i18n="filter_21k">ذهب عيار 21</a></li>
+            <li><a href="#collections" data-i18n="filter_18k">ذهب عيار 18</a></li>
+            <li><a href="#collections" data-i18n="filter_bridal">أطقم العرائس</a></li>
+            <li><a href="#collections" data-i18n="filter_bullion">سبائك وليرات</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4 data-i18n="footer_concierge_title">خدمة كبار الشخصيات</h4>
+          <p class="footer-concierge-text" data-i18n="footer_concierge_text">
+            استشارات خاصة لأطقم العرائس والسبائك الاستثمارية مع فحص فوري ومعتمد.
+          </p>
+          <a href="#contact" class="btn btn-outline btn-sm" data-i18n="nav_book">احجز موعداً</a>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p data-i18n="footer_copy">© 2026 مجوهرات الخالدي. جميع الحقوق محفوظة.</p>
+        <span class="footer-seal" data-i18n="footer_seal">✦ ذهب مضمون ومختوم 100%</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Quick View Modal -->
+  <div class="modal-backdrop" id="quickViewModal" aria-hidden="true">
+    <div class="modal-card" role="dialog" aria-modal="true">
+      <button class="modal-close" id="modalClose" aria-label="Close">✕</button>
+      <div class="modal-badge" id="modalBadge"></div>
+      <h3 id="modalTitle"></h3>
+      <p id="modalDesc"></p>
+      <div class="modal-meta">
+        <span id="modalWeight"></span>
+      </div>
+      <a href="#contact" class="btn btn-gold shimmer-btn full-width" id="modalCta" data-i18n="modal_cta">استفسر عن هذه القطعة</a>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
