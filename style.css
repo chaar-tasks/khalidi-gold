@@ -398,6 +398,11 @@ html[dir="rtl"] .ticker-track {
   color: var(--gold-main);
 }
 
+.hero-content,
+.hero-visual {
+  min-width: 0;
+}
+
 .hero-visual {
   position: relative;
   display: flex;
@@ -407,8 +412,8 @@ html[dir="rtl"] .ticker-track {
 
 .showcase-halo {
   position: absolute;
-  width: 380px;
-  height: 380px;
+  width: min(380px, 90vw);
+  height: min(380px, 90vw);
   border-radius: 50%;
   background: radial-gradient(circle, rgba(212, 175, 55, 0.22), transparent 68%);
   filter: blur(24px);
@@ -430,8 +435,8 @@ html[dir="rtl"] .ticker-track {
 
 .svg-3d-stage {
   position: relative;
-  width: 390px;
-  height: 390px;
+  width: min(390px, 100%);
+  aspect-ratio: 1 / 1;
   display: flex;
   align-items: center;
   justify-content: center;
